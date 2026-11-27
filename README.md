@@ -36,6 +36,10 @@ Gosto de criar aplicações web, da interface à lógica que faz tudo funcionar.
 ### 🛠️ Ferramentas
 
 ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
+![Apache NetBeans](https://img.shields.io/badge/Apache_NetBeans-1B6AC6?style=flat-square&logo=apachenetbeanside&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Codex do ChatGPT](https://img.shields.io/badge/Codex_do_ChatGPT-24292F?style=flat-square)
 
 ## Onde me encontrar
 
