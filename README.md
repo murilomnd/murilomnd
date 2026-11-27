@@ -3,7 +3,7 @@
 
 ## Sobre mim
 
-Gosto de criar aplicações web, da interface à lógica que faz tudo funcionar. Tenho explorado o back-end com Elixir e Phoenix Framework e também pratico programação com C e Java.
+Gosto de criar aplicações web, da interface à lógica que faz tudo funcionar. Também pratico programação com C e Java para desenvolver meu raciocínio lógico e explorar diferentes formas de resolver problemas.
 
 ## Tecnologias e ferramentas
 
