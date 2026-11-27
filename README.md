@@ -3,7 +3,7 @@
 
 ## Sobre mim
 
-Uso este espaço para compartilhar meus projetos de desenvolvimento web e registrar o que aprendo na prática. Aqui você encontra meu site de apresentação, projetos do SENAI e exercícios de programação.
+Gosto de criar aplicações web, da interface à lógica que faz tudo funcionar. Tenho explorado o back-end com Elixir e Phoenix Framework e também pratico programação com C e Java.
 
 ## Tecnologias e ferramentas
 
