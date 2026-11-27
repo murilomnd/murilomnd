@@ -1,5 +1,5 @@
 <h1 align="center">Olá, eu sou Murilo Neres Delbone 👋</h1>
-<p align="center"><strong>Desenvolvimento front-end · Projetos web · SQL</strong></p>
+<p align="center"><strong>Desenvolvimento front-end e back-end · Projetos web · SQL</strong></p>
 
 ## Sobre mim
 
