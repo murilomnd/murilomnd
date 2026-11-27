@@ -10,6 +10,10 @@ Uso este espaço para compartilhar meus projetos de desenvolvimento web e regist
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-2563EB?style=flat-square)
+![Elixir](https://img.shields.io/badge/Elixir-4B275F?style=flat-square&logo=elixir&logoColor=white)
+![Phoenix Framework](https://img.shields.io/badge/Phoenix_Framework-BB441A?style=flat-square&logo=phoenixframework&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![Java](https://img.shields.io/badge/Java-B07219?style=flat-square&logo=openjdk&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
 
 ## Projetos em destaque
