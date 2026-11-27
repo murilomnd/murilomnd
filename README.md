@@ -22,6 +22,7 @@ Gosto de criar aplicações web, da interface à lógica que faz tudo funcionar.
 ### ⚙️ Back-end e frameworks
 
 ![Phoenix Framework](https://img.shields.io/badge/Phoenix_Framework-BB441A?style=flat-square&logo=phoenixframework&logoColor=white)
+![Node.js (básico)](https://img.shields.io/badge/Node.js-b%C3%A1sico-43853D?style=flat-square&logo=nodedotjs&logoColor=white)
 
 ### 🗄️ Bancos de dados
 
