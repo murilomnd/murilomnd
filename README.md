@@ -1,16 +1,26 @@
-## Hi there 👋
+<h1 align="center">Olá, eu sou Murilo Neres Delbone 👋</h1>
+<p align="center"><strong>Desenvolvimento front-end · Projetos web · SQL</strong></p>
 
-<!--
-**murilomnd/murilomnd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mim
 
-Here are some ideas to get you started:
+Uso este espaço para compartilhar meus projetos de desenvolvimento web e registrar o que aprendo na prática. Aqui você encontra meu site de apresentação, projetos do SENAI e exercícios de programação.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias e ferramentas
+
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-2563EB?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
+
+## Projetos em destaque
+
+| Projeto | O que você encontra |
+| --- | --- |
+| [Site de apresentação](https://github.com/murilomnd/Site-demonstra-o-) | Meu site de apresentação e contato, com foco em front-end. |
+| [Projeto SENAI](https://github.com/murilomnd/SITE-PROVA-SENAI) | Site desenvolvido para uma avaliação do SENAI. |
+| [Jogo da Velha](https://github.com/murilomnd/Jogo-da-Velha-) | Projeto de programação baseado no jogo da velha. |
+| [Atividade de SQL](https://github.com/murilomnd/Atividade-SQL) | Repositório dedicado à prática de SQL. |
+
+## Onde me encontrar
+
+[LinkedIn](https://www.linkedin.com/in/murilo-delbone-719860350/) · [Todos os repositórios](https://github.com/murilomnd?tab=repositories)
