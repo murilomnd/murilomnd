@@ -16,14 +16,9 @@ Gosto de criar aplicações web, da interface à lógica que faz tudo funcionar.
 ![Java](https://img.shields.io/badge/Java-B07219?style=flat-square&logo=openjdk&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
 
-## Projetos em destaque
+## Meu site
 
-| Projeto | O que você encontra |
-| --- | --- |
-| [Site de apresentação](https://github.com/murilomnd/Site-demonstra-o-) | Meu site de apresentação e contato, com foco em front-end. |
-| [Projeto SENAI](https://github.com/murilomnd/SITE-PROVA-SENAI) | Site desenvolvido para uma avaliação do SENAI. |
-| [Jogo da Velha](https://github.com/murilomnd/Jogo-da-Velha-) | Projeto de programação baseado no jogo da velha. |
-| [Atividade de SQL](https://github.com/murilomnd/Atividade-SQL) | Repositório dedicado à prática de SQL. |
+[Site de apresentação](https://github.com/murilomnd/Site-demonstra-o-)
 
 ## Onde me encontrar
 
