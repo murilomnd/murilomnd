@@ -22,7 +22,7 @@ Gosto de criar aplicações web, da interface à lógica que faz tudo funcionar.
 ### ⚙️ Back-end e frameworks
 
 ![Phoenix Framework](https://img.shields.io/badge/Phoenix_Framework-BB441A?style=flat-square&logo=phoenixframework&logoColor=white)
-![Node.js (básico)](https://img.shields.io/badge/Node.js-b%C3%A1sico-43853D?style=flat-square&logo=nodedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=nodedotjs&logoColor=white)
 
 ### 🗄️ Bancos de dados
 
@@ -36,10 +36,6 @@ Gosto de criar aplicações web, da interface à lógica que faz tudo funcionar.
 ### 🛠️ Ferramentas
 
 ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
-
-## Meu site
-
-[Site de apresentação](https://github.com/murilomnd/Site-demonstra-o-)
 
 ## Onde me encontrar
 
